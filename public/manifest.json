@@ -1,0 +1,15 @@
+{
+  "name": "Live Gold Tracker",
+  "short_name": "Gold Rate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/199/199836.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
